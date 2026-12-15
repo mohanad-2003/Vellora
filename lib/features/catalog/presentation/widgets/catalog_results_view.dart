@@ -19,6 +19,7 @@ import 'product_results.dart';
 /// Loading / error / empty / results presentation shared by the Catalog and
 /// Search screens. Owns the sort + filter + view-mode plumbing so both screens
 /// stay thin.
+///
 class CatalogResultsView extends StatelessWidget {
   const CatalogResultsView({
     super.key,

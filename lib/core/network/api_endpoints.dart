@@ -61,4 +61,6 @@ class ApiEndpoints {
   static const String notificationsReadAll = '/notifications/read-all';
   static String notificationRead(String id) => '/notifications/$id/read';
   static String notification(String id) => '/notifications/$id';
+
+  static const String paymentSession = '/payments/checkout-session';
 }
